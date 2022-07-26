@@ -10,7 +10,7 @@ Create a new git tag for the new version, and attach a release message.
 git tag -a <version> -m '<message>'
 
 # for example
-git tag -a 0.2.0 -m 'Release 0.2.0'
+git tag -a v0.2.0 -m 'Release v0.2.0'
 ```
 
 ## Step 2: Push git tags
